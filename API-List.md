@@ -1,6 +1,6 @@
 ### Login
 
-We don't use normal password. Instead, we use an answer to a secure question as a password. So, when a user wants to login, we will show the question to the user based on the username or email he/she inputs. This question also acts as a tip to remind the user what the password is. Everyone has something engraved.
+We don't use normal password. Instead, we use an answer to a secure question as a password. So, when a user wants to login, we will show the question to the user based on the username or email. This question also acts as a tip to remind the user what the password is. Everyone has something engraved.
 
 ##### API
 
