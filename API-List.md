@@ -8,14 +8,14 @@ We don't use normal password. Instead, we use an answer to a secure question as 
 	
 		Endpoint: /api/login
 		Http method: GET
-        Params: username/email(at least one must be provided)
-        Return: question
-        Example: /api/login?username=ward
+                Params: username/email(at least one must be provided)
+                Return: question
+                Example: /api/login?username=ward
         
-* Login
+* Login(maybe use spring oauth2 instead)
 
 		Endpoint: /api/login
-		Http method: GET
+		Http method: POST
 		Params: username/email(at least one must be provided), password
 		Return: user information
 		Example: /api/login?username=ward&password=password
