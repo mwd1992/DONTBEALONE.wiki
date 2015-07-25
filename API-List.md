@@ -10,7 +10,7 @@ We don't use normal password. Instead, we use an answer to a secure question as 
 	        Http method: GET
             Params: username/email(at least one must be provided)
             Return: question
-            Example: /api/login?username=ward
+            Example: /api/detective/question?username=ward
         
 * Login(maybe use spring oauth2 instead)
 
