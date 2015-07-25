@@ -6,8 +6,8 @@ We don't use normal password. Instead, we use an answer to a secure question as 
 
 * Get question
 	
-	    Endpoint: /api/login
-	    Http method: GET
+	        Endpoint: /api/login
+	        Http method: GET
             Params: username/email(at least one must be provided)
             Return: question
             Example: /api/login?username=ward
